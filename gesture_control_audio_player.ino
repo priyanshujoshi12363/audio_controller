@@ -4,7 +4,7 @@
 #include <MPU6050.h>
 
 #define DFPLAYER_RX 10
-#define DFPLAYER_TX 11a
+#define DFPLAYER_TX 11
 #define MPU_ADDR 0x68
 
 SoftwareSerial dfSerial(DFPLAYER_RX, DFPLAYER_TX);
